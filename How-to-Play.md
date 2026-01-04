@@ -38,82 +38,92 @@ Each player's turn follows this sequence:
 
 ## Command Reference
 
+All commands are case-insensitive and have short aliases for fast input.
+
 ### Turn Commands
 
-| Command | Description |
-|---------|-------------|
-| `next` | Advance to the next phase |
-| `done` | Complete your turn |
+| Command | Alias | Description |
+|---------|-------|-------------|
+| `next` | `n` | Advance to the next phase |
+| `done` | `ZZ` | Complete your turn |
 
 ### Ship Building
 
-```
-build new <code> <name>     Create new ship draft
-build set pd=X b=X s=X t=X m=X sr=X     Set attributes
-build commit                Commit draft (spend BP)
-build cancel                Cancel draft
-build drafts                List pending drafts
-```
+| Command | Alias | Description |
+|---------|-------|-------------|
+| `build new <code> <name>` | `bn` | Create new ship draft |
+| `build set pd=X b=X...` | `bs` | Set attributes |
+| `build commit` | `bc` | Commit draft (spend BP) |
+| `build cancel` | `bx` | Cancel draft |
+| `build drafts` | `bd` | List pending drafts |
 
 **Example: Build a WarpShip**
 ```
-> build new W1 Vanguard
-> build set pd=5 b=3 s=2 t=1 m=6
-> build commit
+> bn W Vanguard
+> bs pd=5 b=3 s=2 t=1 m=6
+> bc
 ```
 Cost: PD(5) + B(3) + S(2) + T(1) + M(2) + WG(5) = 18 BP
 
 ### Deployment
 
-```
-deploy <ship> <system>      Deploy ship to base star
-```
+| Command | Alias |
+|---------|-------|
+| `deploy <ship> <system>` | `ds` |
 
 **Example:**
 ```
-> deploy W1 SONAL
+> ds W1 SONAL
 FLEET COMMAND: Vanguard (W1) deployed to SONAL
 ```
 
 ### Movement
 
-```
-move <ship> <destination> [waypoints...]
-```
+| Command | Alias |
+|---------|-------|
+| `move <ship> <dest>` | `m` |
+| `pick <ship>` | `p` |
+| `drop <ship>` | `dd` |
 
 **Example:**
 ```
-> move W1 NIPPUR
-NAV: Vanguard (W1) transit to NIPPUR [1310] complete. Power expended: 3 PD
+> m W1 NIPPUR
+NAV: Vanguard (W1) transit to NIPPUR [1310] complete.
 ```
 
 ### Combat
 
-When ships occupy the same star hex, combat is triggered automatically.
+| Command | Alias | Description |
+|---------|-------|-------------|
+| `combat` | `c` | Show combat status |
+| `combat order ...` | `co` | Queue attack order |
+| `combat commit` | `cc` | Submit all orders |
+| `combat cancel` | `cx` | Cancel orders |
+| `combat drafts` | `cd` | List pending orders |
+| `combat apply ...` | `ca` | Assign damage |
 
-```
-combat order <ship> <tactic> <target> <allocation>
-combat commit               Submit all orders
-combat cancel               Cancel and rewrite
-```
-
-**Tactics:**
-- `attack` — Aggressive offense
-- `dodge` — Defensive maneuvering
-- `retreat` — Escape attempt (WarpShips only)
+**Tactics:** `attack` (`a`) • `dodge` (`d`) • `escape` (`e`)
 
 **Example:**
 ```
-> combat order W1 attack S25 d=2 b=3 s=0
-> combat commit
+> co W1 a S25 d=2 b=3 s=0
+> cc
 ```
+
+### Repair/Resupply
+
+| Command | Alias |
+|---------|-------|
+| `repair <ship> <attr> <N>` | `rp` |
+| `resupply <ship> <N>` | `rs` |
 
 ### Information
 
-```
-status      Show game state
-fleet       List your ships
-```
+| Command | Description |
+|---------|-------------|
+| `status` | Show game state |
+| `fleet` | List your ships |
+| `help` or `?` | Show help |
 
 ---
 
