@@ -85,7 +85,25 @@ Combat-focused ships need weapons and shields. Economy-focused ships need extrac
 |-----------|------|---------|
 | LRS (Long Range Scanner) | 3 CR | Detect resources in system |
 | TB (Transporter Beam) | 5 CR | Extract resources remotely |
-| DR (Drones) | 4 CR | Extract from hazardous locations |
+| DR (Drones) | 4 CR | Extract from hazardous locations, salvage wrecks |
+
+### Salvage
+```
+salvage <ship>    # At wreck sites like UMMA (The Graveyard)
+```
+Requires DR (Drones). 90% chance to recover 2-5 units of random resources; 10% chance of hazard encounter causing hull damage.
+
+## Facilities
+
+Facilities at star systems provide bonuses to the controlling player. Facilities are captured by occupying the system with no enemy ships for 2 consecutive turns.
+
+| Facility | Effect |
+|----------|--------|
+| SHIPYARD | Build new ships |
+| REPAIR_DOCK | Repair damaged ships |
+| REFINERY | Fabrication bonuses |
+| TRADE_HUB | +5 CR/turn income |
+| FORTRESS | Combat defense bonus |
 
 **Note:** LRS, TB, and DR do not affect ship destruction. A ship is only destroyed when its combat attributes (PD, B, S, T, M, SR) are reduced to zero.
 
