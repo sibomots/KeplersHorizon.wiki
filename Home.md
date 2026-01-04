@@ -8,6 +8,8 @@ Kepler's Horizon is a two-player tactical space combat game where players build 
 
 - [How to Play](How-to-Play) — Getting started, interface, and basic commands
 - [Rules](Rules) — Complete game rules and combat system
+- [Economy](Economy) — Resources, trading, and manufacturing
+- [The Grimoire](The-Grimoire) — Star systems and xenoform species
 - [Next Steps](Next-Steps) — Upcoming features and known limitations
 
 ## Game Overview
@@ -29,6 +31,20 @@ Accumulate Victory Points by occupying enemy base stars at the start of your tur
 |------|------|-------------|
 | **WarpShip** | W1-W9 | Can travel between stars via warplines, may carry SystemShips |
 | **SystemShip** | S01-S99 | Cannot travel between stars alone, must be carried by WarpShips |
+
+## Resources
+
+Eight types of raw materials power the economy:
+
+| Resource | Uses |
+|----------|------|
+| FERROUS | Hull construction |
+| RARE_EARTH | Electronics, screens |
+| CRYSTALLINE | Beams, warp drives |
+| VOLATILE | Fuel, missiles |
+| EXOTIC | Special technology |
+
+Use `extract` to gather resources, `market` to check prices, and `trade` to buy/sell.
 
 ## Getting Started
 
