@@ -73,8 +73,8 @@ Cost: PD(5) + B(3) + S(2) + T(1) + M(2) + WG(5) = 18 BP
 
 **Example:**
 ```
-> ds W1 SONAL
-FLEET COMMAND: Vanguard (W1) deployed to SONAL
+> ds W1 ARVEN
+FLEET COMMAND: Vanguard (W1) deployed to ARVEN
 ```
 
 ### Movement
@@ -87,8 +87,8 @@ FLEET COMMAND: Vanguard (W1) deployed to SONAL
 
 **Example:**
 ```
-> m W1 NIPPUR
-NAV: Vanguard (W1) transit to NIPPUR [1310] complete.
+> m W1 KORAL
+NAV: Vanguard (W1) transit to KORAL [1310] complete.
 ```
 
 ### Combat

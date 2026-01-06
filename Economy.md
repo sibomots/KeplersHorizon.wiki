@@ -58,13 +58,13 @@ Convert raw materials into components.
 | Resource | Abbrev | Uses | Notable Sources |
 |----------|--------|------|-----------------|
 | FERROUS | Fe | Hull construction | The Anvil, The Shatter |
-| RARE_EARTH | Re | Electronics, screens | Jewel (UR), The Shatter |
+| RARE_EARTH | Re | Electronics, screens | Jewel (BELIX), The Shatter |
 | RADIOACTIVE | Rd | Power, weapons | Limited deposits |
-| CRYSTALLINE | Cr | Beams, warp drives | Glassine (KISH) |
-| VOLATILE | Vo | Fuel, missiles | Shepherd (SONAL) |
+| CRYSTALLINE | Cr | Beams, warp drives | Glassine (XYLEN) |
+| VOLATILE | Vo | Fuel, missiles | Shepherd (ARVEN) |
 | WATER | H2O | Life support | Verdance, Hanging Gardens |
 | ORGANIC | Or | Food, medicine | Verdance, Dagan's Rest |
-| EXOTIC | Ex | Special technology | Keplerite (ELAM) |
+| EXOTIC | Ex | Special technology | Keplerite (QUELL) |
 
 ## Fabrication Recipes
 
